@@ -1,0 +1,4 @@
+ID,Vehicle No,Ownership,Driver Name,Phone No,Facilities
+1,KA16AP2003,own,Pavan,1234567890,"oxygen,duty doctor"
+2,KA17AA2005,outsourced,Raj,1234567890,"oxygen,nurse"
+3,KA13PP2005,own,Ram,1234567890,"oxygen,ventilator,duty doctor"
