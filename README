@@ -1,0 +1,11 @@
+Ambulance-Management-System
+Run main.py
+Run gui.py for Tkinter
+Database: MySQL
+Features:
+- Add new ambulances with complete details
+- View ambulance records in tabular form
+- Add doctors and nurses
+- Assign staff to ambulances
+- Prevent double staff assignment
+- Store and retrieve data from MySQL
